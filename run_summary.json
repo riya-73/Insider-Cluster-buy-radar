@@ -1,0 +1,42 @@
+{
+  "run_at_utc": "2026-12-09T14:32:09.586070+00:00",
+  "quarters": [
+    "2024q4",
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4",
+    "2026q1",
+    "2026q2",
+    "2026q3"
+  ],
+  "purchase_rows": 60877,
+  "cluster_count": 2361,
+  "backtest": [
+    {
+      "horizon": "30 days",
+      "n": 2099,
+      "average_excess": 0.04814737339036403,
+      "median_excess": 0.011202836214137868,
+      "win_rate": 0.5459742734635541,
+      "non_winning_cases": 953
+    },
+    {
+      "horizon": "90 days",
+      "n": 2054,
+      "average_excess": 0.031119511483679387,
+      "median_excess": -0.012763493784091806,
+      "win_rate": 0.46592015579357354,
+      "non_winning_cases": 1097
+    },
+    {
+      "horizon": "180 days",
+      "n": 1857,
+      "average_excess": 0.04333710868498902,
+      "median_excess": -0.04044708876144809,
+      "win_rate": 0.4388799138395261,
+      "non_winning_cases": 1042
+    }
+  ],
+  "database": "data/cluster_buys.sqlite"
+}
