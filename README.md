@@ -61,7 +61,3 @@ The SQLite file keeps analysis fields only and omits reporting-owner street and 
 - **As-filed inputs:** amendments, delayed filings, errors, and inconsistent reported values can affect owner counts and dollar totals. The SEC dataset is not a substitute for the original filings.
 - **Method assumptions:** CEO/CFO participation depends on text matching; transaction values use reported shares times reported per-share prices; overlapping qualifying windows are not emitted as separate events. The yfinance auto-adjusted close series incorporates split and distribution adjustments; the study omits transaction costs, taxes, slippage, and risk adjustment.
 - **No causality:** descriptive excess returns do not show that insider purchases caused subsequent returns.
-
-## Resume bullet
-
-Built a Python/Streamlit insider-buy cluster screener that joins SEC Form 4 tables, ranks 14-day multi-insider purchase events, and measures forward returns versus SPY with a reproducible SQLite-backed workflow.
